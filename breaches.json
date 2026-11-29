@@ -1,7 +1,40 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "entries": [
+    {
+      "date": "2026-11-28",
+      "company": "Jagex (RuneScape)",
+      "type": "Passwords",
+      "title": "RuneScape maker Jagex says intruders may have reached player emails, hashed passwords and authenticator data.",
+      "summary": "Jagex, which runs RuneScape and Old School RuneScape, spotted unauthorized access to some of its systems on November 28 and briefly took its login servers offline. The company says email addresses, hashed passwords and authenticator token information may have been exposed, but not payment details or game data. It has reset all authenticator tokens, added an email verification code at next login, and is asking players to change their passwords.",
+      "tip": "If you play RuneScape, change your password on the official site, change it anywhere else you reused it, and set your authenticator up again.",
+      "source": "COGconnected",
+      "sourceShort": "CC",
+      "url": "https://cogconnected.com/2026/11/jagex-suffers-security-breach-urges-players-to-change-their-passwords/"
+    },
+    {
+      "date": "2026-11-27",
+      "company": "College Board",
+      "type": "Passwords",
+      "title": "College Board says attackers saw names and emails for some users and could start password resets on some accounts.",
+      "summary": "College Board, which runs the SAT and the CSS Profile financial aid form, says attackers got into the systems used to create new accounts and the CSS Profile system. Names and email addresses for a small share of users were seen, and in some cases the attackers were able to begin password resets; the company says it found no sign they reached test scores. It paused new account sign-ups and CSS Profile access while it investigates.",
+      "tip": "If you or your child has a College Board account, sign in by typing the site address yourself rather than using an emailed reset link, and change that password anywhere else it was reused.",
+      "source": "Cyber Security News",
+      "sourceShort": "CSN",
+      "url": "https://cybersecuritynews.com/sat-provider-college-board-hacked/"
+    },
+    {
+      "date": "2026-11-27",
+      "company": "pCloud Pass",
+      "type": "Password managers",
+      "title": "pCloud says an attack on its Pass password manager exposed a small number of user email addresses.",
+      "summary": "Storage company pCloud says its pCloud Pass service was hit by a cyberattack that exposed some users' email addresses, which were then used in login attempts that set off alerts about unfamiliar devices. pCloud says passwords, notes and other saved items were not compromised and that its cloud storage service was not affected. It has not said how many people were involved or how the addresses were taken.",
+      "tip": "If you use pCloud Pass, open it from the app or a saved bookmark rather than links in alert emails, and never give your master password to anyone who contacts you.",
+      "source": "Cyber Security News",
+      "sourceShort": "CSN",
+      "url": "https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/"
+    },
     {
       "date": "2026-11-25",
       "company": "Backloggd",
