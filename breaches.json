@@ -1,7 +1,18 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "entries": [
+    {
+      "date": "2026-11-29",
+      "company": "Decathlon (via outside provider)",
+      "type": "Email list",
+      "title": "Emails and delivery details for about 137,500 Decathlon France online shoppers leaked from an outside provider.",
+      "summary": "Someone got into customer data held by a service provider used by Decathlon's French website, and the files were later posted on a cybercrime forum. The leak includes names, email addresses, phone numbers, postal addresses and order and delivery details, some going back to 2021; Decathlon says no passwords or bank details were taken. The company says it has cut off the access, will email affected customers and is notifying France's privacy regulator.",
+      "tip": "If you have ordered from Decathlon, be wary of delivery texts or emails that mention your real orders, and check order status in the Decathlon app or website instead of clicking links.",
+      "source": "Cyber Security News",
+      "sourceShort": "CSN",
+      "url": "https://cybersecuritynews.com/decathlon-data-breach/"
+    },
     {
       "date": "2026-11-28",
       "company": "Jagex (RuneScape)",
