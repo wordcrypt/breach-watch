@@ -1,6 +1,6 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "entries": [
     {
       "date": "2026-11-29",
@@ -23,6 +23,17 @@
       "source": "COGconnected",
       "sourceShort": "CC",
       "url": "https://cogconnected.com/2026/11/jagex-suffers-security-breach-urges-players-to-change-their-passwords/"
+    },
+    {
+      "date": "2026-11-27",
+      "company": "easyDNS",
+      "type": "Passwords",
+      "title": "Domain host easyDNS says weakly hashed passwords for about 28,900 email mailboxes were taken in a break-in.",
+      "summary": "Canadian domain and email provider easyDNS found an intruder in its cloud account in late November after a break-in that started through an internal monitoring tool. The attackers got customer contact details, some customers' cloud access keys, and the passwords for 28,941 easyMail mailboxes, which were stored with an older, unsalted hashing method; no full card numbers were involved. The company has switched to stronger password storage, is making customers reset control panel passwords, and is telling them to change mailbox passwords and replace exposed keys.",
+      "tip": "If you use easyDNS email, change your mailbox password now, change it anywhere else you reused it, and log in by typing the company's address yourself rather than using email links.",
+      "source": "Cyber Security News",
+      "sourceShort": "CSN",
+      "url": "https://cybersecuritynews.com/easydns-data-breach/"
     },
     {
       "date": "2026-11-27",
