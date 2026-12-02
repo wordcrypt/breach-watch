@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "entries": [
+    {
+      "date": "2026-11-30",
+      "company": "Turnitin",
+      "type": "Email list",
+      "title": "Plagiarism checker Turnitin says names and email addresses of some users may have been reached during a 54-day intrusion.",
+      "summary": "Turnitin says attackers used software flaws to get into systems behind its Similarity, iThenticate and Feedback Studio tools between October 1 and November 23. In a November 30 update, the company said names and email addresses tied to some accounts may have been accessed, but it found no sign that student papers were reached, and it has not said how many people are affected. Investigators from Kroll will send each affected school details by December 14, and Turnitin says its systems are safe to use.",
+      "tip": "If you or your child uses Turnitin through school, be wary of emails that claim to come from Turnitin or the school about your account, and sign in through your school's usual portal instead of links.",
+      "source": "K-12 Dive",
+      "sourceShort": "K12",
+      "url": "https://www.k12dive.com/news/cybersecurity-incidents-expose-college-board-turnitin-user-data/875907/"
+    },
+    {
+      "date": "2026-11-30",
+      "company": "dm drugstores (via Bazaarvoice)",
+      "type": "Email list",
+      "title": "German drugstore chain dm says customer names and emails were exposed through hacked review provider Bazaarvoice.",
+      "summary": "Intruders got into Bazaarvoice, an outside company that handles product reviews for dm, in mid-October, and dm learned about it on November 28; dm says its own systems were not attacked. Depending on the person, names, email addresses, order numbers and order totals were exposed, while passwords and payment details were not, and New Zealand retailer Noel Leeming reported being hit too. dm has not said how many customers are affected and is warning shoppers to be careful with unexpected messages.",
+      "tip": "If you shop at dm, treat emails about your orders or reviews with suspicion, and never give out a password or card details in reply to one.",
+      "source": "BleepingComputer",
+      "sourceShort": "BC",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
+    },
     {
       "date": "2026-11-29",
       "company": "Decathlon (via outside provider)",
