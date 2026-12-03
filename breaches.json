@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "entries": [
+    {
+      "date": "2026-12-02",
+      "company": "LifeStance Health",
+      "type": "Email list",
+      "title": "Hackers emailed LifeStance therapy patients directly, claiming to have stolen data on about 2.1 million people.",
+      "summary": "A group calling itself Redwire sent mass emails to patients of LifeStance Health, a U.S. therapy and telehealth platform, saying it had taken names, email addresses, phone numbers, appointment details and support messages. LifeStance confirmed an outsider got unauthorized access to some of its data, but says it has seen no sign that health records were reached or that data was copied out, and its review is still going. The 2.1 million figure comes from the hackers and has not been confirmed.",
+      "tip": "If you are a LifeStance patient, don't reply to or click links in emails about the breach, and contact LifeStance only through its official website or phone number.",
+      "source": "TechCrunch",
+      "sourceShort": "TC",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
+    },
+    {
+      "date": "2026-12-02",
+      "company": "pCloud Pass (update)",
+      "type": "Password managers",
+      "title": "pCloud now says attackers could see encrypted copies of some users' password vaults, not just email addresses.",
+      "summary": "In a follow-up email to customers, pCloud said the November 27 attack on its Pass password manager let intruders view encrypted copies of password vaults, after first saying only a small number of email addresses were exposed. The company says master passwords were not affected, that it stopped the attack within hours and signed everyone out, but it has not said how many users were hit or whether the vault copies were downloaded. pCloud is urging users to change reused master passwords and important account passwords and to reset two-step verification.",
+      "tip": "If you use pCloud Pass, change your master password if you've used it anywhere else, update passwords for your email and bank first, and turn on two-step verification.",
+      "source": "CyberInsider",
+      "sourceShort": "CI",
+      "url": "https://cyberinsider.com/pcloud-pass-data-breach-encrypted-vaults/"
+    },
     {
       "date": "2026-11-30",
       "company": "Turnitin",
