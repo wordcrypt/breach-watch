@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
+    {
+      "date": "2026-12-03",
+      "company": "DoorDash",
+      "type": "Email list",
+      "title": "DoorDash says attackers using AI tools took customer contact details over about five weeks.",
+      "summary": "DoorDash told users that outsiders had access to some of its systems from October 22 to November 25 and took names, email addresses, phone numbers and delivery addresses. The company says passwords, payment cards and government ID details were not reached, and it has not said how many people are affected. DoorDash says it closed the hole, contacted law enforcement and is tightening its defenses.",
+      "tip": "Expect fake DoorDash emails and texts, and open the app yourself instead of clicking links about refunds, orders or account problems.",
+      "source": "Global News",
+      "sourceShort": "GN",
+      "url": "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
+    },
+    {
+      "date": "2026-12-03",
+      "company": "The Globe and Mail",
+      "type": "Email list",
+      "title": "The Globe and Mail warned subscribers that an intruder took their contact details in a November 22 breach.",
+      "summary": "The Canadian newspaper emailed affected customers saying someone got into one of its internal systems on November 22 and took phone numbers, email addresses and postal codes. It says credit card details and passwords were not affected and has not said how many readers are involved. The paper says it is still investigating and strengthening its security.",
+      "tip": "If you subscribe to The Globe and Mail, be wary of emails or calls about your subscription or payments, and sign in only by typing the site's address yourself.",
+      "source": "CBC News",
+      "sourceShort": "CBC",
+      "url": "https://ca.news.yahoo.com/globe-mail-says-customer-data-175954739.html"
+    },
     {
       "date": "2026-12-02",
       "company": "LifeStance Health",
