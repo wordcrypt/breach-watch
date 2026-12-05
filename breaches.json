@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "company": "Woolworths (Australia)",
+      "type": "Email list",
+      "title": "Australia's biggest grocer says hackers reached a database with details on about 14 million customers.",
+      "summary": "Woolworths told the Australian stock exchange that outsiders got into a database holding names, dates of birth, home and email addresses, phone numbers and Everyday Rewards loyalty details. The company says passwords, credit cards and bank details were not affected, and New Zealand shoppers were not involved. It has taken the database offline, limited access to the Everyday Rewards app and website, brought in outside experts and notified Australian authorities.",
+      "tip": "Watch for fake messages about Everyday Rewards points or refunds, and go to the Woolworths app or website yourself instead of using links in texts or emails.",
+      "source": "Reuters (via Insurance Journal)",
+      "sourceShort": "RT",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/04/894621.htm"
+    },
+    {
+      "date": "2026-12-04",
+      "company": "Microsoft 365 (device code phishing)",
+      "type": "Business accounts",
+      "title": "Phishers quietly took over 326 work accounts at 305 organizations by adding their own devices.",
+      "summary": "Security firm Huntress reported that during November attackers tricked employees into approving a sign-in on Microsoft's real login page, then used that approval to register their own computers in the victims' Microsoft 365 setups. That gave them lasting access to email, OneDrive and SharePoint without needing the victims' passwords, and a password change alone does not remove it. Huntress says the campaign is still running; no victim organizations have been named.",
+      "tip": "Never type a code into a Microsoft sign-in page because an email or document asked you to, and if your business uses Microsoft 365, have your admin check for unknown devices on staff accounts.",
+      "source": "The Register",
+      "sourceShort": "REG",
+      "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+    },
     {
       "date": "2026-12-03",
       "company": "DoorDash",
