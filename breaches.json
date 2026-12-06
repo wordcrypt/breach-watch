@@ -1,7 +1,18 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "entries": [
+    {
+      "date": "2026-12-04",
+      "company": "webgo (German web host)",
+      "type": "Business accounts",
+      "title": "Hackers got into a German web host's customer system, possibly reaching usernames, service PINs and bank details.",
+      "summary": "German hosting company webgo said attackers broke into its customer and contract management system on December 3 and it spotted the intrusion the next day. Contact details, bank and invoice data, usernames, service PINs and some domain transfer codes may have been seen, though hosted websites and mailboxes appear untouched. webgo closed the hole, reset service PINs, disabled the affected transfer codes, switched off some old passwords as a precaution, and reported the attack to police and data protection authorities.",
+      "tip": "If you host a site or domain with webgo, change your portal password by typing the address yourself, turn on two-step login, and double-check any invoice or payment request before paying.",
+      "source": "ComputerBase",
+      "sourceShort": "CB",
+      "url": "https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687/"
+    },
     {
       "date": "2026-12-04",
       "company": "Woolworths (Australia)",
