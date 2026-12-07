@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "entries": [
+    {
+      "date": "2026-12-05",
+      "company": "LF Mall (South Korea)",
+      "type": "Passwords",
+      "title": "Korean fashion retailer LF Mall says an intruder reached member IDs, encrypted passwords and contact details.",
+      "summary": "South Korean online fashion store LF Mall posted a notice on December 5 saying an outsider got into its customer data system without permission; it learned of the intrusion on December 4. User IDs, encrypted passwords, names, birth dates, mobile numbers, gender and email addresses may have been exposed, and the company has not said how many members are affected. LF Mall blocked the access route, set up a response team, checked its whole system, notified affected members one by one and reported the case to regulators and police.",
+      "tip": "If you shop at LF Mall, reset your password at your next login, change it anywhere else you used the same one, and ignore texts or emails that ask you to click a link about the breach.",
+      "source": "Digital Today",
+      "sourceShort": "DT",
+      "url": "https://digitaltoday.co.kr/en/view/135994/lf-mall-personal-data-breach-password-reset-needed"
+    },
+    {
+      "date": "2026-12-04",
+      "company": "Mixpanel",
+      "type": "Business accounts",
+      "title": "Analytics firm Mixpanel signed out all users and reset credentials after attackers abused a software flaw.",
+      "summary": "Mixpanel, an analytics service used by many apps and websites, said attackers exploited a flaw in open-source software inside its web app starting November 26; it spotted the activity on November 30 and fixed the hole on December 1. The company says a subset of customers was affected but has not said how many or whether any data was taken. It signed out all users, reset customer and internal credentials, cancelled old API keys and connected-app access, and began emailing affected customers on December 4.",
+      "tip": "If your business uses Mixpanel, set up new API credentials, reconnect your integrations, and be wary of any email asking you to log in or confirm account details.",
+      "source": "BleepingComputer",
+      "sourceShort": "BC",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    },
     {
       "date": "2026-12-04",
       "company": "webgo (German web host)",
