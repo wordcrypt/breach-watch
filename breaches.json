@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
+    {
+      "date": "2026-12-09",
+      "company": "Hargreaves Lansdown",
+      "type": "Email list",
+      "title": "UK investment platform Hargreaves Lansdown says intruders took client details, including National Insurance numbers and account balances.",
+      "summary": "Hargreaves Lansdown told clients that an outsider obtained names, birth dates, contact details, National Insurance numbers and account information such as holdings balances; it has not said how many of its 2.2 million-plus clients are affected. The firm says it found no sign that passwords, Secure Numbers, bank details or ID documents were taken, and that client money is safe. It says the incident is contained, has told the authorities, and is offering UK clients free credit and identity monitoring.",
+      "tip": "If you have a Hargreaves Lansdown account, expect convincing scam emails and calls that quote your details, and never give anyone your full login or Secure Number.",
+      "source": "The Register",
+      "sourceShort": "TR",
+      "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "US state unemployment portals (Texas, Maryland and others)",
+      "type": "Passwords",
+      "title": "Attacks on unemployment benefit systems in at least 17 US states knocked several claims websites offline.",
+      "summary": "Texas residents reported that their unemployment accounts were hijacked, with logins, two-step codes, email addresses and bank details changed, shortly before the state took its portal offline; Texas now confirms a cyber incident. Reports say attacks starting December 4 hit at least 17 states, with odd spikes in email and bank-detail changes, and portals in states including Maryland and Wisconsin were taken down. The US Labor Department has opened a criminal investigation, and several states are asking people to file by phone for now.",
+      "tip": "If you have ever had a state unemployment account, check that its email, phone and bank details are still yours once it is back online, and use a password you use nowhere else.",
+      "source": "The Next Web",
+      "sourceShort": "TNW",
+      "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline"
+    },
     {
       "date": "2026-12-08",
       "company": "PAL CLOSET / 3COINS (Japan)",
@@ -12,6 +34,17 @@
       "source": "Open Class Actions",
       "sourceShort": "OCA",
       "url": "https://openclassactions.com/news/data-breaches/pal-closet-data-breach.php"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Bitkey (via AfterShip)",
+      "type": "Email list",
+      "title": "Bitcoin wallet maker Bitkey says an attacker reached 8,708 customer email addresses through its shipping partner.",
+      "summary": "An attacker got into order and checkout records held by AfterShip, the shipment-tracking company Bitkey uses, exposing 8,708 email addresses plus some names, street addresses and phone numbers. Bitkey says its app, wallets and keys were not affected. It switched off the affected services and order lookup on its store and notified the customers involved.",
+      "tip": "If you bought a Bitkey, be suspicious of any email or text about your order or wallet, and never share your wallet recovery details with anyone.",
+      "source": "The Block",
+      "sourceShort": "TB",
+      "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252"
     },
     {
       "date": "2026-12-07",
