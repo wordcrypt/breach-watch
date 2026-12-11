@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "company": "Rakuten Securities (update)",
+      "type": "Email list",
+      "title": "Rakuten Securities will pay 2,000 yen each to about 2.71 million customers caught up in its November breach.",
+      "summary": "Japanese online broker Rakuten Securities said it will compensate roughly 2.71 million customers affected by the unauthorized access it first disclosed in November. The company says the leaked details include information about customers' asset holdings and salaries. It says it has not confirmed any theft of passwords or trading PINs, or any unauthorized logins or trades tied to the breach.",
+      "tip": "If you have a Rakuten Securities account, treat any message about the payment or your account with suspicion and log in only through the official app or a bookmarked address.",
+      "source": "Reuters (via WKZO)",
+      "sourceShort": "RT",
+      "url": "https://wkzo.com/2026/12/11/rakuten-securities-to-pay-2-7-million-customers-12-each-over-data-breach/"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Bunnings (Australia)",
+      "type": "Email list",
+      "title": "Hardware chain Bunnings says an outsider reached about 70,000 customer and supplier records, including email addresses.",
+      "summary": "Bunnings owner Wesfarmers told the Australian stock exchange that staff found a third party had gained access to a company database. Names, email addresses and in some cases phone numbers for about 70,000 customers and suppliers were reached, while the company says card details, birth dates, purchase history and passwords were not. Bunnings says it contained the access, is notifying the people affected and has told government agencies and regulators.",
+      "tip": "If you shop with or supply Bunnings, be wary of unexpected emails, texts or calls that claim to come from Bunnings or Wesfarmers, and don't click links in them.",
+      "source": "Yahoo Finance Australia",
+      "sourceShort": "YF",
+      "url": "https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html"
+    },
     {
       "date": "2026-12-09",
       "company": "Hargreaves Lansdown",
