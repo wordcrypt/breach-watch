@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "company": "Gumtree",
+      "type": "Passwords",
+      "title": "UK classifieds site Gumtree says an intruder copied user names, contact details and scrambled passwords.",
+      "summary": "Gumtree says someone briefly got into part of its systems and copied names, email addresses, phone numbers where users had added one, and account passwords stored in hashed (scrambled) form. The company says no payment or bank details were taken, and it has not said how many accounts were involved. It has brought in outside security specialists, told the UK data regulator, and emailed affected users asking them to change their passwords.",
+      "tip": "If you have a Gumtree account, change that password and any other account where you used the same one, and ignore messages with login or reset links that claim to be from Gumtree.",
+      "source": "The Independent (via AOL)",
+      "sourceShort": "IND",
+      "url": "https://www.aol.com/articles/emails-passwords-accessed-gumtree-cyber-171256000.html"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "EVE Online",
+      "type": "Business accounts",
+      "title": "EVE Online players warned after someone used an internal login to gather account details at scale.",
+      "summary": "The team behind EVE Online and EVE Vanguard says someone used an internal credential for a login service on one of its websites to pull player account information in bulk. Some records may include full names and dates of birth, mostly for accounts created around June 2019, but the company says passwords and payment details were not included. It says it has seen no account takeovers so far and will email players whose personal details were exposed.",
+      "tip": "If you play EVE, turn on two-step login, use a password you don't use anywhere else, and be wary of messages asking you to log in or verify your account.",
+      "source": "Massively Overpowered",
+      "sourceShort": "MOP",
+      "url": "https://massivelyop.com/2026/12/11/eve-online-and-eve-vanguard-alerts-players-to-a-security-breach-that-exposed-character-and-account-details/"
+    },
     {
       "date": "2026-12-11",
       "company": "Rakuten Securities (update)",
@@ -12,6 +34,17 @@
       "source": "Reuters (via WKZO)",
       "sourceShort": "RT",
       "url": "https://wkzo.com/2026/12/11/rakuten-securities-to-pay-2-7-million-customers-12-each-over-data-breach/"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Nestlé",
+      "type": "Business accounts",
+      "title": "Nestlé confirms hackers stole data on employees, consumers and partners after two extortion groups made claims.",
+      "summary": "Food giant Nestlé confirmed that attackers got into its systems and took information about staff, consumers and business partners, after two extortion groups claimed the theft. One group posted what it says are nearly 1 million records from Nestlé's Microsoft work-account directory, and BleepingComputer found the two groups' samples matched. Nestlé has not said how many people are affected and says it has contained the incident with outside experts.",
+      "tip": "If you deal with Nestlé as a customer, supplier or staff member, don't give a password or payment details to anyone who contacts you claiming to be from the company.",
+      "source": "BleepingComputer",
+      "sourceShort": "BC",
+      "url": "https://bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data"
     },
     {
       "date": "2026-12-10",
@@ -34,6 +67,17 @@
       "source": "The Register",
       "sourceShort": "TR",
       "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Avant (via vendor login)",
+      "type": "Business accounts",
+      "title": "Online lender Avant is notifying about 11 million people after an outsider used a vendor's login to reach its records.",
+      "summary": "Avant says someone used login credentials belonging to one of its vendors to get into stored customer records, possibly starting in April, before it spotted the activity in late October. Depending on the person, the data includes names, email and home addresses, phone numbers, Social Security numbers, dates of birth, ID details and bank account numbers. Avant is offering 24 months of free credit monitoring to people who get a notice.",
+      "tip": "If you get an Avant letter, sign up for the free credit monitoring, consider freezing your credit, and watch your bank account for withdrawals you don't recognize.",
+      "source": "eSecurity Planet",
+      "sourceShort": "ESP",
+      "url": "https://www.esecurityplanet.com/threats/news-avant-data-breach-nearly-11-million/"
     },
     {
       "date": "2026-12-08",
