@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "entries": [
+    {
+      "date": "2026-12-11",
+      "company": "Ryanair (via APEXX)",
+      "type": "Email list",
+      "title": "Ryanair says about 500,000 passengers' names, contact details and booking references were taken from its payment provider.",
+      "summary": "Ryanair says an outsider got into the database of APEXX, a payment company it uses, around December 3, and reached names, contact details and booking reference numbers for roughly 500,000 passengers. The airline says its own systems were not breached and no payment details were taken. It has stopped using APEXX for now, blocked online changes to affected bookings, told the Irish data regulator, and warned that the details could be used in scam messages.",
+      "tip": "If you have flown or booked with Ryanair, be suspicious of any email, text or call about your booking, and never give your full card number or security code to someone who contacts you.",
+      "source": "BleepingComputer",
+      "sourceShort": "BC",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Wizz Air",
+      "type": "Passwords",
+      "title": "Budget airline Wizz Air says an intruder reached account email addresses and scrambled passwords.",
+      "summary": "Wizz Air says it spotted an outsider inside one of its systems on December 10 and found they had reached the email addresses and hashed (scrambled) passwords tied to some wizzair.com accounts. The airline says the actual passwords and payment card details were not taken, and it has not said how many accounts were involved. It says it has locked down the affected system, told the authorities, and is emailing customers to ask them to change their passwords.",
+      "tip": "If you have a Wizz Air account, change that password and any other account where you used the same one, and be wary of emails or texts claiming to be from Wizz Air.",
+      "source": "Security Affairs",
+      "sourceShort": "SA",
+      "url": "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html"
+    },
     {
       "date": "2026-12-11",
       "company": "Gumtree",
@@ -67,6 +89,17 @@
       "source": "The Register",
       "sourceShort": "TR",
       "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Australia Post",
+      "type": "Email list",
+      "title": "Australia Post says hackers took names, addresses and email addresses of about 5 million customers.",
+      "summary": "Australia Post says hackers got into its systems and took names, home addresses and email addresses for about 5 million customers, plus details on about 335,000 current and former staff. It says no bank or card details or ID documents were included, and it has not said how the attackers got in. The postal service has apologised, published a security notice, and asked people to stay alert.",
+      "tip": "Expect fake parcel-delivery emails and texts this holiday season, and check deliveries by typing the Australia Post address yourself instead of tapping links in messages.",
+      "source": "The Record",
+      "sourceShort": "TR",
+      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
     },
     {
       "date": "2026-12-08",
