@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "entries": [
+    {
+      "date": "2026-12-12",
+      "company": "LOT Polish Airlines (via claims vendor)",
+      "type": "Business accounts",
+      "title": "Hackers used stolen logins at an outside company that handles LOT passenger claims and downloaded some data.",
+      "summary": "LOT's parent company, Polish Aviation Group, says attackers signed in to an outside provider that handles the airline's passenger claims, using login details taken from that provider, and downloaded part of the data held there. It says its security tools spotted the activity and cut off access quickly, which limited the damage. The airline has not yet said how many passengers are affected or exactly what was taken, and says its review is still under way.",
+      "tip": "If you have ever filed a complaint or compensation claim with LOT, watch for emails or calls about your claim and check any payment request directly with the airline before acting on it.",
+      "source": "Reuters (via WHBL)",
+      "sourceShort": "RT",
+      "url": "https://whbl.com/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says/"
+    },
+    {
+      "date": "2026-12-12",
+      "company": "Jet2 and Virgin Atlantic (via APEXX)",
+      "type": "Email list",
+      "title": "Jet2 says about 75,000 customers were caught up in the APEXX payment-provider breach, and Virgin Atlantic about 100.",
+      "summary": "Jet2 says limited personal details for roughly 75,000 customers were reached in the breach at APEXX, the same payment company behind Ryanair's recent warning, and that 23 of those customers also had payment details accessed. Virgin Atlantic says around 100 of its customers were affected, including some payment information, because it sends very few transactions through APEXX. Jet2 has told the UK data regulator, contacted the 23 customers directly, and says it will reach out to others if they need to do anything.",
+      "tip": "If you have booked with Jet2 or Virgin Atlantic, treat unexpected booking or refund messages with suspicion, and check your card statement for charges you don't recognize.",
+      "source": "LBC",
+      "sourceShort": "LBC",
+      "url": "https://www.lbc.co.uk/article/data-breach-hits-airline-passengers-5HjdpLY_2/"
+    },
     {
       "date": "2026-12-11",
       "company": "Ryanair (via APEXX)",
