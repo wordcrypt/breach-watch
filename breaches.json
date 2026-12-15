@@ -1,7 +1,40 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "entries": [
+    {
+      "date": "2026-12-14",
+      "company": "iLovePDF",
+      "type": "Email list",
+      "title": "Popular PDF website iLovePDF warns that some users' names and email addresses may have been copied.",
+      "summary": "iLovePDF emailed affected users on December 14 to say an outsider got into part of its systems on December 3 and may have copied first names, last names and email addresses. The company says passwords, payment details and uploaded files were not involved, and it has not said how many people are affected. It says it blocked the access, isolated the affected system and told the authorities.",
+      "tip": "If you have an iLovePDF account, be wary of emails asking you to open, sign or log in to see a document, and type the site's address yourself instead of clicking a link.",
+      "source": "TechJuice",
+      "sourceShort": "TJ",
+      "url": "https://www.techjuice.pk/ilovepdf-data-breach-emails-usernames-leaked/"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Barnes & Noble (via Yotpo)",
+      "type": "Email list",
+      "title": "Barnes & Noble says customer names, email addresses and order details were exposed at its product-review provider.",
+      "summary": "Barnes & Noble is warning customers about a breach at Yotpo, the outside company that runs reviews and ratings for its online store and its Paper Source brand. Names, email addresses, order details and in some cases phone numbers were exposed, while payment details were not, and no customer count has been given. Yotpo says it is still working out which customers were affected, and Barnes & Noble has temporarily taken its Barnes & Noble Press website offline.",
+      "tip": "If you have shopped at Barnes & Noble or Paper Source online, don't click links in unexpected order or account emails; the company says it never asks for passwords or payment details by email or text.",
+      "source": "Neowin",
+      "sourceShort": "NW",
+      "url": "https://www.neowin.net/news/barnes--noble-discloses-data-breach-exposing-names-and-phone-numbers/"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Bunnings (update)",
+      "type": "Email list",
+      "title": "Bunnings finds a second breach, this time in systems that process online orders in Australia and New Zealand.",
+      "summary": "While looking into last week's breach, Bunnings found that an outsider had also reached platforms used to process online orders from its websites, apps and Marketplace. Names, addresses, email addresses, phone numbers and order details were accessed, while the company says passwords, card details and birth dates were not. Bunnings has not said how many customers are affected, says it has taken steps to fix the cause, and is working with outside security experts.",
+      "tip": "If you have ordered from Bunnings online, be suspicious of delivery, refund or order messages, even ones that mention a real purchase, and check your order on the official site or app.",
+      "source": "1News (New Zealand)",
+      "sourceShort": "1N",
+      "url": "https://www.1news.co.nz/2026/12/14/bunnings-confirms-further-data-breach-affecting-kiwi-customers/"
+    },
     {
       "date": "2026-12-12",
       "company": "LOT Polish Airlines (via claims vendor)",
@@ -23,6 +56,17 @@
       "source": "LBC",
       "sourceShort": "LBC",
       "url": "https://www.lbc.co.uk/article/data-breach-hits-airline-passengers-5HjdpLY_2/"
+    },
+    {
+      "date": "2026-12-11",
+      "company": "Fnatic",
+      "type": "Passwords",
+      "title": "Esports team Fnatic confirms a breach; about 270,000 email addresses were exposed, some with scrambled passwords.",
+      "summary": "Fnatic says a cyberattack on several of its services exposed some fans' usernames, email addresses and hashed (scrambled) passwords. Breach-alert service Have I Been Pwned counted about 270,000 email addresses in the data, with birth dates, locations and purchases also listed among the exposed details. Fnatic says it has secured its systems, fixed the weaknesses and reported the attack to the authorities.",
+      "tip": "If you have a Fnatic account, change that password and any other account where you used the same one, and check your email address at haveibeenpwned.com.",
+      "source": "Insider Gaming",
+      "sourceShort": "IG",
+      "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/"
     },
     {
       "date": "2026-12-11",
@@ -158,6 +202,17 @@
     },
     {
       "date": "2026-12-07",
+      "company": "Otsuka Shokai (Alpha Mail 2, Japan)",
+      "type": "Passwords",
+      "title": "Japanese business email service Alpha Mail 2 says outsiders may have seen some customers' email passwords.",
+      "summary": "Otsuka Shokai says someone broke into the systems behind its Alpha Mail 2 email service, and passwords for some customers' mailboxes, both administrator and regular accounts, may have been viewed. The company has not said how many accounts are involved, and as of December 7 it had not found any logins using the exposed passwords. It says it has closed the way in, consulted the police, and would force a reset on affected administrator accounts not changed by December 14.",
+      "tip": "If your business uses Alpha Mail 2, change every mailbox password now, along with any other account where the same password was used.",
+      "source": "IT Trend (Japan)",
+      "sourceShort": "IT",
+      "url": "https://it-trend.jp/news/01-376"
+    },
+    {
+      "date": "2026-12-07",
       "company": "Bitkey (via AfterShip)",
       "type": "Email list",
       "title": "Bitcoin wallet maker Bitkey says an attacker reached 8,708 customer email addresses through its shipping partner.",
@@ -188,6 +243,17 @@
       "source": "Malwarebytes",
       "sourceShort": "MB",
       "url": "https://malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos"
+    },
+    {
+      "date": "2026-12-05",
+      "company": "IndieGala",
+      "type": "Passwords",
+      "title": "PC game store IndieGala says intruders may have reached account logins, including some passwords kept in readable form.",
+      "summary": "IndieGala emailed customers about a break-in that took place in October, saying email addresses, usernames, login details and some transaction information may have been accessed. For some accounts, that may include passwords stored in readable form; the store has not said how many accounts are affected. It says it has contained the incident and added protections, and it told everyone who signs in with a password to set a new one by December 11.",
+      "tip": "If you have an IndieGala account, set a new password on the official site, and change it everywhere else you used the old one, starting with your email and game store accounts.",
+      "source": "BellCrier",
+      "sourceShort": "BEL",
+      "url": "https://bellcrier.com/news/indiegala-data-breach/"
     },
     {
       "date": "2026-12-05",
