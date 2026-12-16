@@ -1,7 +1,95 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "entries": [
+    {
+      "date": "2026-12-15",
+      "company": "The Range, Wilko and Homebase (UK)",
+      "type": "Passwords",
+      "title": "The Range tells customers to change their passwords after an intruder reached online account and order details.",
+      "summary": "CDS Superstores, which owns The Range, Wilko and Homebase, emailed customers to say an outsider had temporary access to part of its systems. At The Range that covered names, email addresses, phone numbers and possibly addresses and partial card details; stored passwords were encrypted, but the company still advises changing them. Wilko and Homebase shoppers may have had contact and order details exposed, and no customer count has been given.",
+      "tip": "If you have an account at The Range, change that password now, and change it anywhere else you used the same one.",
+      "source": "Plymouth Herald (via Yahoo News UK)",
+      "sourceShort": "PH",
+      "url": "https://uk.news.yahoo.com/cyber-attack-sees-range-wilko-211709870.html"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Cdiscount (France)",
+      "type": "Passwords",
+      "title": "French shopping site Cdiscount warns that passwords customers typed on its website may have been captured.",
+      "summary": "Cdiscount emailed some customers to say a malicious act aimed at its website may have let an outsider capture what they typed there, including names, birth dates, addresses, email addresses and passwords. It says its internal systems were not broken into and bank details were not affected. The company has reset the affected passwords and secured the site, but has not said how many people are involved.",
+      "tip": "If you shop at Cdiscount, set a new password and change it on any other site where you used the old one.",
+      "source": "Génération NT",
+      "sourceShort": "GNT",
+      "url": "https://www.generation-nt.com/actualites/cdiscount-reinitialisation-mot-passe-acte-malveillance-2086191"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Trend Micro (partner portal)",
+      "type": "Business accounts",
+      "title": "Security company Trend Micro says login passwords for its partner portal leaked from a hacked server.",
+      "summary": "Trend Micro says attackers used a newly disclosed Microsoft server flaw to take data from one of its servers in Japan. The data included names, company names, email addresses, usernames and passwords for the portal its business partners use. The company has reset the affected passwords, is contacting those customers directly, and says it has seen no logins using the leaked details and no effect on its products.",
+      "tip": "If your business has a Trend Micro partner login, change that password anywhere else you used it and be wary of emails claiming to be from Trend Micro.",
+      "source": "Techzine",
+      "sourceShort": "TZ",
+      "url": "https://www.techzine.eu/news/security/146611/trend-micro-hit-by-data-breach-following-nemesiis-attack/"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Sainsbury's (UK)",
+      "type": "Email list",
+      "title": "Sainsbury's says names, email addresses and home addresses may have been taken from its Christmas food order site.",
+      "summary": "UK supermarket Sainsbury's is emailing customers after a cyber attack on its food to order website, which people use to pre-order festive food. Names, email addresses, home addresses and phone numbers may have been accessed, while the company says passwords, payment card numbers and Nectar details were not. It says the problem is fixed and orders are unaffected, and has not said how many customers are involved.",
+      "tip": "If you ordered festive food from Sainsbury's, don't click links in messages about your order or a refund; go to the official site yourself to check.",
+      "source": "ITV News",
+      "sourceShort": "ITV",
+      "url": "https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"
+    },
+    {
+      "date": "2026-12-15",
+      "company": "Brown Thomas Arnotts (via Yotpo)",
+      "type": "Email list",
+      "title": "Irish department stores Brown Thomas and Arnotts say customer emails and order details were exposed at their review provider.",
+      "summary": "Brown Thomas Arnotts is warning customers about the breach at Yotpo, the same outside review company behind the Barnes & Noble notice. Names, email addresses and purchase details may have been accessed, while the retailer says passwords, payment cards and loyalty information were not. It has stopped using Yotpo for now, brought in outside security experts and told Ireland's data protection regulator.",
+      "tip": "Be cautious with any unexpected email, text or call about an order, even if it names something you really bought.",
+      "source": "Silicon Republic",
+      "sourceShort": "SR",
+      "url": "https://www.siliconrepublic.com/enterprise/brown-thomas-arnotts-customer-data-compromised-breach"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Microsoft 365 (Hostile Harbor phishing kit)",
+      "type": "Business accounts",
+      "title": "A phishing kit broke into 286 work accounts at 265 organizations, adding its own login method within seconds.",
+      "summary": "Security firm Huntress described a phishing kit it calls Hostile Harbor, which passes a victim's password and sign-in approval through to Microsoft and keeps the resulting access for the attacker. About 18 seconds after the first sign-in it adds its own authenticator to the account, so changing the password alone does not lock the attacker out. The emails often come from a real business contact whose account was already hacked.",
+      "tip": "If you think you signed in through a fake Microsoft page, have your admin sign out all sessions and remove unknown authenticators as well as resetting the password.",
+      "source": "Huntress",
+      "sourceShort": "HU",
+      "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Mailbird",
+      "type": "Passwords",
+      "title": "Email app Mailbird says some official Windows downloads and updates carried malware.",
+      "summary": "Mailbird says some copies of version 4.38.2 of its Windows email app, including automatic updates, were tampered with and could give an attacker a way into the computer. It says a limited number of Windows users were affected and have been notified, but it cannot tell whether anyone's computer was actually accessed. Mac and mobile users were not affected, and a clean version, 4.39.1, is available.",
+      "tip": "If you use Mailbird on Windows, update it and run a full antivirus scan; if anything is found, change your email and other important passwords from a different device.",
+      "source": "Breach News",
+      "sourceShort": "BN",
+      "url": "https://breachnews.com/cyber-attacks/mailbird-next-windows-installer-malware/"
+    },
+    {
+      "date": "2026-12-14",
+      "company": "Ninja Blog (Japan)",
+      "type": "Passwords",
+      "title": "Japanese blogging service Ninja Blog says an intruder took email addresses and encrypted passwords.",
+      "summary": "Ninja Tools, the company behind Ninja Blog, says an outsider got into its systems starting December 5 and took email addresses, encrypted login passwords, nicknames and blog IDs. It has fixed the flaw, disabled passwords on accounts known to be affected and signed those users out. It is asking all users to change their passwords, even those who were not contacted, and has not said how many accounts are involved.",
+      "tip": "If you have a Ninja Blog or Ninja Tools account, change the password there and anywhere else you used it.",
+      "source": "Security Measures Lab (Japan)",
+      "sourceShort": "SML",
+      "url": "https://rocket-boys.co.jp/security-measures-lab/ninja-blog-account-data-breach-202612/"
+    },
     {
       "date": "2026-12-14",
       "company": "iLovePDF",
@@ -155,6 +243,17 @@
       "source": "The Register",
       "sourceShort": "TR",
       "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+    },
+    {
+      "date": "2026-12-08",
+      "company": "Montbell (Japan)",
+      "type": "Passwords",
+      "title": "Outdoor brand Montbell says about 4.39 million customer records were taken, including encrypted passwords.",
+      "summary": "Japanese outdoor gear maker Montbell found on December 7 that an outsider had copied customer records from its website. They include names, addresses, phone numbers, email addresses, login IDs and encrypted passwords, plus partial card details for some shoppers; the 4.39 million figure counts some people more than once. The company has taken its website offline, reported the breach to regulators and is notifying customers by email or letter.",
+      "tip": "If you have a Montbell account, change the password on any other site where you used the same one, and don't click links in emails about the breach.",
+      "source": "ScanNetSecurity",
+      "sourceShort": "SNS",
+      "url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html"
     },
     {
       "date": "2026-12-08",
