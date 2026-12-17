@@ -1,7 +1,62 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "company": "Dedeman (Romania)",
+      "type": "Passwords",
+      "title": "Romanian home improvement chain Dedeman says customer email addresses and scrambled passwords were taken from an old login system.",
+      "summary": "Dedeman told customers that outsiders copied email addresses and hashed (scrambled) passwords from a login system it no longer uses. It says card details, home addresses, phone numbers and order records were not taken, and that its current login system, which requires a new password, is not affected. It is notifying the Romanian authorities and has not said how many customers are involved.",
+      "tip": "If you ever had a Dedeman account, change that old password anywhere else you still use it.",
+      "source": "Bitdefender",
+      "sourceShort": "BD",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/dedeman-data-breach-password-hashes"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "David Jones, Rip Curl, Kathmandu and others (via Yotpo)",
+      "type": "Email list",
+      "title": "More than a dozen retailers, including David Jones, Rip Curl and Kathmandu, are caught up in the Yotpo breach.",
+      "summary": "The breach at Yotpo, an outside company that handles product reviews for online stores, now reaches a long list of Australian retailers, also including Decjuba, LSKD, Sportscraft and Volcom. Depending on the store, names, email addresses, phone numbers and order details may have been exposed, while Yotpo says passwords and payment card details were not. Yotpo says the breach is contained, and affected stores have been emailing customers.",
+      "tip": "Treat any unexpected message about a past order as suspicious, and go to the store's own website instead of clicking a link.",
+      "source": "ABC News (Australia)",
+      "sourceShort": "ABC",
+      "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Dospara (Japan, via Yotpo)",
+      "type": "Email list",
+      "title": "Japanese PC store Dospara says about 907,000 customer email addresses may have been exposed at its review provider.",
+      "summary": "Dospara says the break-in at Yotpo, the outside service it uses for product reviews, may have exposed 907,217 email addresses, some nicknames, and order details going back to 2015. It says names, home addresses, payment details and Dospara login passwords were not included. The company is emailing customers who may be affected.",
+      "tip": "If you have shopped at Dospara, don't open links or attachments in unexpected emails that mention your order.",
+      "source": "Dospara notice",
+      "sourceShort": "DO",
+      "url": "https://www.dospara.co.jp/event/info-261216.html"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "VodafoneZiggo (Netherlands, via FrontWave)",
+      "type": "Email list",
+      "title": "Dutch telecom company VodafoneZiggo says details of about 148,000 customers and employees leaked from its voucher supplier.",
+      "summary": "VodafoneZiggo says a cyberattack hit FrontWave, an outside company that issues vouchers for it. Names and email addresses were exposed, and in some cases mobile numbers, customer numbers and voucher details, while the company says passwords, home addresses and bank details were not. It has reported the breach to the Dutch privacy regulator, paused voucher redemption and informed the people affected.",
+      "tip": "Don't click links in messages about a Vodafone or Ziggo voucher; go to the company's website yourself.",
+      "source": "ID.nl",
+      "sourceShort": "ID",
+      "url": "https://id.nl/zekerheid-en-gemak/veilig-online/beveiligingssoftware/datalek-bij-vodafoneziggo-gegevens-van-148000-klanten-en-medewerkers-gelekt"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "Roller (Germany)",
+      "type": "Email list",
+      "title": "German furniture chain Roller says an intruder reached online shoppers' contact details and order history.",
+      "summary": "Roller emailed customers about a break-in at its online shop. Names, addresses, email addresses, phone numbers, customer numbers, order history and the payment method used were exposed, while the company says passwords and payment data were not taken. It still advises changing your shop password, and has not said how many customers are affected.",
+      "tip": "If you shop at Roller online, change your password there and anywhere you reused it, and double-check any payment request that claims to be from the store.",
+      "source": "Netzwelt",
+      "sourceShort": "NW",
+      "url": "https://www.netzwelt.de/news/262210-datenschutzvorfall-roller-moebelhaus-warnt-kunden-solltet-tun.html"
+    },
     {
       "date": "2026-12-15",
       "company": "The Range, Wilko and Homebase (UK)",
@@ -298,6 +353,17 @@
       "source": "Open Class Actions",
       "sourceShort": "OCA",
       "url": "https://openclassactions.com/news/data-breaches/pal-closet-data-breach.php"
+    },
+    {
+      "date": "2026-12-07",
+      "company": "Goldwin (Japan)",
+      "type": "Passwords",
+      "title": "Outdoor clothing company Goldwin says up to 7.4 million customer records, including scrambled passwords, may have been taken.",
+      "summary": "Goldwin first reported a break-in at its online store system on December 7, and gave a fuller count on December 16. Up to 7,443,198 records may be involved, covering names, addresses, phone numbers, email addresses, birth dates, login IDs, hashed (scrambled) passwords and, for some customers, the last four digits of a card. The company has shut down its online store and member login while outside experts investigate.",
+      "tip": "If you have a Goldwin online account, change that password anywhere else you used it, and watch for fake Goldwin emails.",
+      "source": "Goldwin notice",
+      "sourceShort": "GW",
+      "url": "https://about.goldwin.co.jp/news/page-41201"
     },
     {
       "date": "2026-12-07",
