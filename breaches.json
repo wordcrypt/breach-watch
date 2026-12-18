@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "entries": [
+    {
+      "date": "2026-12-17",
+      "company": "Konami Style (Japan)",
+      "type": "Email list",
+      "title": "Konami says records for up to about 2.24 million customers of its Japanese online shop may have leaked.",
+      "summary": "Konami Digital Entertainment says an outsider got into Konami Style, its online store in Japan, on December 16, and it has taken the shop offline. Registration records going back to 2003 may have been exposed, including names, birth dates, phone numbers, home and email addresses, login IDs and purchase history, along with some game download codes; Konami says passwords were not included. It has reported the incident to Japan's privacy regulator and plans to email affected customers once it knows more.",
+      "tip": "If you have ever shopped at Konami Style, ignore calls, emails or texts claiming to be from Konami and never click their links.",
+      "source": "SMTPedia",
+      "sourceShort": "SM",
+      "url": "https://smtpedia.com/konami-style-breach-2-24-million-customer-emails/"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "OMEGA (watches)",
+      "type": "Email list",
+      "title": "Luxury watchmaker OMEGA says hackers reached details from its online store orders placed between 2017 and 2021.",
+      "summary": "OMEGA, part of the Swatch Group, says attackers used a flaw in an outside software piece that connected its online store to payment providers. Names, email addresses, phone numbers and purchase amounts for orders from 2017 to 2021 were exposed, while the company says card, bank and password data were not. It shut the online store, fixed the flaw and is warning customers about phishing, but has not said how many people are affected.",
+      "tip": "If you bought from OMEGA online, watch for fake emails about your order, and change your MyOmega password anywhere else you used it.",
+      "source": "Open Class Actions",
+      "sourceShort": "OCA",
+      "url": "https://openclassactions.com/news/data-breaches/swatch-group-omega-online-store-data-breach-2026.php"
+    },
     {
       "date": "2026-12-16",
       "company": "Dedeman (Romania)",
