@@ -1,7 +1,40 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "company": "Nojima Mobile (Japan)",
+      "type": "Email list",
+      "title": "Japanese electronics retailer Nojima says up to about 18.48 million member records may have leaked.",
+      "summary": "Nojima says an outsider got into part of an internal system it uses for data analysis, and it cut off the access on December 16. Records for Nojima Mobile members may have been exposed, including email addresses, birth dates, gender, postal codes and point card numbers, plus details and encrypted passwords for 398 employees; Nojima says customer names, phone numbers, card details and customer login passwords were not included. It has reported the incident to Japan's privacy regulator, is consulting police and says no misuse has been confirmed so far.",
+      "tip": "If you are a Nojima Mobile member, be suspicious of emails or texts mentioning your points or account, and open the official app yourself instead of clicking links.",
+      "source": "SmartScope",
+      "sourceShort": "SS",
+      "url": "https://smartscope.blog/en/blog/nojima-mobile-data-breach-up-about-18-48-2026/"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "The Edge Malaysia (via Naviga)",
+      "type": "Passwords",
+      "title": "Business publisher The Edge Malaysia tells subscribers to reset their passwords after a breach at its subscription provider.",
+      "summary": "The Edge Malaysia says an intruder got into systems at Naviga Global, the company that runs its digital newspaper subscriptions, and the platform was taken offline. Subscriber names, email and home addresses, phone numbers and subscription login details may have been exposed; card details were not stored there. The publisher has not said how many subscribers are affected and is asking everyone to change their subscription password and any matching passwords used elsewhere.",
+      "tip": "If you subscribe to The Edge Malaysia, change that password now, and change it on any other site where you used the same or a similar one.",
+      "source": "SMTPedia",
+      "sourceShort": "SM",
+      "url": "https://smtpedia.com/the-edge-malaysia-naviga-breach-subscriber-emails-logins"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "1Password (update)",
+      "type": "Password managers",
+      "title": "1Password says its November breach started with a fake recruiter who sent a developer a booby-trapped coding test.",
+      "summary": "New reports from 1Password say a fake LinkedIn recruiter sent one of its developers a coding test carrying malicious code, which let the attacker steal access and slip unreviewed code into a release that ran for 24 minutes on November 19. The stolen customer data came from two database tables, and the company again says encrypted vaults and their keys were not taken. It still has not said how many customers are affected; it finished notifying them on December 1 and says users do not need to change anything.",
+      "tip": "If you use 1Password, ignore unexpected invitation or account recovery emails and open the app or website yourself; and if a recruiter asks you to run a coding test, treat that file as suspicious.",
+      "source": "The Hacker News",
+      "sourceShort": "THN",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
     {
       "date": "2026-12-17",
       "company": "Konami Style (Japan)",
