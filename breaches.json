@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "entries": [
+    {
+      "date": "2026-12-19",
+      "company": "Rolex",
+      "type": "Email list",
+      "title": "Rolex confirms hackers copied customer names and email addresses from its systems in Geneva.",
+      "summary": "Rolex says an unauthorized party got into its systems and exported customer data, which it detected in early December. Names and email addresses were taken, though not every field for every customer; Rolex says no passwords were taken and payment data was not reached. It has not said how many customers are affected, reported the incident to Switzerland's data protection commissioner, replaced access credentials and brought in outside specialists.",
+      "tip": "If you are a Rolex customer, be wary in the coming months of emails, calls or texts that mention Rolex or this breach, and never click their links.",
+      "source": "t-online",
+      "sourceShort": "TO",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101585418/rolex-hacker-stehlen-kundendaten-konzern-warnt-vor-phishing.html"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "majica (Japan)",
+      "type": "Email list",
+      "title": "Japanese e-money service majica says about 748,515 customer inquiry records leaked.",
+      "summary": "Pan Pacific International Financial Service, which runs the majica e-money service, says an outsider got into its servers, and it shut them down on December 16 when it found the break-in. Records of store and call center inquiries were exposed, including names, phone numbers, email and home addresses, birth dates and majica numbers, plus a small number of card, bank account and passport numbers; card security codes and expiry dates were not included. The company says it will contact affected customers one by one and is tightening access and monitoring.",
+      "tip": "If you use majica, be suspicious of unexpected calls, texts or emails about your account, and check your card and bank statements.",
+      "source": "SmartScope",
+      "sourceShort": "SS",
+      "url": "https://smartscope.blog/en/blog/majica-data-breach-748-515-records-leaked-affected-2026/"
+    },
     {
       "date": "2026-12-18",
       "company": "Nojima Mobile (Japan)",
