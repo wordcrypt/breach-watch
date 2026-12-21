@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "entries": [
+    {
+      "date": "2026-12-21",
+      "company": "Sompo Japan (via i-entry)",
+      "type": "Email list",
+      "title": "Sompo Japan says customer survey records, up to 11.62 million in the largest group, may have leaked from a contractor's system.",
+      "summary": "Sompo Japan Insurance says an outsider got into servers run by its contractor Scala Communications, which operates the i-entry survey system, on December 4, and the access route has been blocked. Depending on the service, names, email and home addresses, phone numbers, birth dates, policy numbers and survey answers may have been exposed, and some free-text answers may include health details; bank and card details have not been confirmed as leaked. Sompo is still working out how many people are affected and will contact them in turn.",
+      "tip": "If you are a Sompo Japan customer, be wary of calls, emails or texts about your policy or this incident, and don't click their links.",
+      "source": "SmartScope",
+      "sourceShort": "SS",
+      "url": "https://smartscope.blog/en/blog/sompo-japan-i-entry-data-breach-no-bank-2026/"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Native Instruments",
+      "type": "Email list",
+      "title": "Music software maker Native Instruments says an old access key that was never switched off was used to copy customer account details.",
+      "summary": "Native Instruments says it found on December 1 that an access credential belonging to a related party, which should have been turned off when that party's access ended, was used in November to copy some customer account information. Names, postal and email addresses and license serial numbers may have been taken; the company says passwords, login details and payment information were not, and customer accounts were not entered. It has revoked the credential, reported the incident to its data protection regulator and has not said how many customers are affected.",
+      "tip": "If you have a Native Instruments account, ignore emails that ask you to confirm payment details, and sign in through the official site or app yourself.",
+      "source": "Help Net Security",
+      "sourceShort": "HNS",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/"
+    },
     {
       "date": "2026-12-19",
       "company": "Rolex",
@@ -12,6 +34,28 @@
       "source": "t-online",
       "sourceShort": "TO",
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101585418/rolex-hacker-stehlen-kundendaten-konzern-warnt-vor-phishing.html"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Kmart (Australia and NZ, via Yotpo)",
+      "type": "Email list",
+      "title": "Kmart tells customers in Australia and New Zealand their names, emails and orders were exposed in the Yotpo breach.",
+      "summary": "Kmart says Yotpo, the outside company that runs its product reviews, told it an unauthorized party reached Kmart customer information. Names, email addresses, order numbers and the products bought were exposed; Kmart says phone numbers, addresses, passwords and payment details were not, and its own systems were not breached. It has not said how many customers are affected and says the incident is contained.",
+      "tip": "If you shop at Kmart, be suspicious of emails about your orders or reviews, and never give out passwords or verification codes.",
+      "source": "EFTM",
+      "sourceShort": "EF",
+      "url": "https://eftm.com/2026/12/kmart-cyber-breach-yotpo-285255"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "1Password (browser extension flaw)",
+      "type": "Password managers",
+      "title": "Researcher shows a booby-trapped web page could slowly read some saved details from 1Password's Chrome-style browser extension.",
+      "summary": "A researcher at security firm Terra found that a malicious site could measure the size of 1Password's autofill menu and use it to work out saved names, email addresses and parts of card numbers one character at a time. 1Password fixed the card and name leaks in December updates and added an option to stop matching emails and usernames in autofill, though the researcher says email addresses can still leak with default settings. There is no report of it being used in real attacks.",
+      "tip": "If you use the 1Password browser extension, update it now and consider turning off email and username suggestions in its autofill settings.",
+      "source": "BleepingComputer",
+      "sourceShort": "BC",
+      "url": "https://bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site"
     },
     {
       "date": "2026-12-18",
