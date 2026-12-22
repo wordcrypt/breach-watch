@@ -1,6 +1,6 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "entries": [
     {
       "date": "2026-12-21",
@@ -23,6 +23,28 @@
       "source": "Help Net Security",
       "sourceShort": "HNS",
       "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Casa",
+      "type": "Email list",
+      "title": "Bitcoin security company Casa says some customers' email addresses and plan details were exposed.",
+      "summary": "Casa says an outsider got into customer data on December 13 and saw a subset of customer email addresses along with subscription details such as sign-up and renewal dates. The company says private keys, wallet balances, vault details, ID documents, phone numbers and home addresses were not exposed. Casa has emailed affected customers and warned them to expect targeted phishing and fake support calls.",
+      "tip": "If you use Casa, ignore any call or email asking for your seed phrase or password, and turn on two-step sign-in for your email.",
+      "source": "crypto.news",
+      "sourceShort": "CN",
+      "url": "https://crypto.news/casa-bitcoin-customer-data-breach/"
+    },
+    {
+      "date": "2026-12-20",
+      "company": "itch.io",
+      "type": "Passwords",
+      "title": "Indie game store itch.io says an old 2015 copy of its user database was stolen, including scrambled passwords.",
+      "summary": "itch.io confirmed that an attacker took a database backup from April 2015 during a December 15 intrusion. It may hold usernames, emails, bcrypt-scrambled passwords, names, addresses, partial card numbers, seller payout details and developer keys, and some still-working API keys were used to reach current accounts. The company says it found no sign the attacker reached its current systems.",
+      "tip": "If you joined itch.io on or before April 14, 2015, change your password there and anywhere else you used the same one.",
+      "source": "Twisted Voxel",
+      "sourceShort": "TV",
+      "url": "https://twistedvoxel.com/itch-io-data-breach-2015-database/"
     },
     {
       "date": "2026-12-19",
@@ -113,6 +135,17 @@
       "url": "https://smtpedia.com/konami-style-breach-2-24-million-customer-emails/"
     },
     {
+      "date": "2026-12-17",
+      "company": "Hostelworld",
+      "type": "Email list",
+      "title": "Hostelworld says guest names, emails, phone numbers and booking details were exposed, and scammers are already using them.",
+      "summary": "Travel booking site Hostelworld says an outsider got into guest booking data on December 10. Names, email addresses, phone numbers, booking dates and booked properties were exposed; the company says passwords and payment details were not. Guests have since received WhatsApp messages that mention their real trips and push them to pay through fake links, and Hostelworld has reported the breach to Ireland's data regulator.",
+      "tip": "If a message about your hostel booking asks you to confirm or pay through a link, don't click it; check the booking in the Hostelworld app instead.",
+      "source": "Malwarebytes Labs",
+      "sourceShort": "MB",
+      "url": "https://malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details"
+    },
+    {
       "date": "2026-12-16",
       "company": "OMEGA (watches)",
       "type": "Email list",
@@ -177,6 +210,17 @@
       "source": "Netzwelt",
       "sourceShort": "NW",
       "url": "https://www.netzwelt.de/news/262210-datenschutzvorfall-roller-moebelhaus-warnt-kunden-solltet-tun.html"
+    },
+    {
+      "date": "2026-12-16",
+      "company": "IKEA (via Yotpo)",
+      "type": "Email list",
+      "title": "IKEA says names and email addresses of customers who posted older product reviews were exposed in the Yotpo breach.",
+      "summary": "Ingka Group, IKEA's largest franchise operator, says its review provider Yotpo was breached, exposing customers who left online reviews in 2024 or earlier. Depending on the country, names or nicknames, email addresses, reviewed products and in some places order numbers and dates were exposed; IKEA Singapore says there is no sign passwords or payment details were affected. IKEA has told the authorities and is contacting affected customers, but has not said how many people are involved.",
+      "tip": "If you've reviewed IKEA products online, be wary of emails about your orders and check them in the IKEA app or website instead of clicking links.",
+      "source": "Cybersecurity News",
+      "sourceShort": "CSN",
+      "url": "https://cybersecuritynews.com/ikea-customer-data-breach/"
     },
     {
       "date": "2026-12-15",
