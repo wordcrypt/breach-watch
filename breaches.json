@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "entries": [
+    {
+      "date": "2026-12-22",
+      "company": "Fidelity International (UK)",
+      "type": "Email list",
+      "title": "Fidelity International says hackers got UK investing customers' names, emails, birth dates and postcodes from its email platform.",
+      "summary": "Fidelity International says an attacker used a weakness in a system it uses to send emails to customers and reached personal details of some UK Personal Investing customers: names, email addresses, dates of birth and postcodes. The company says passwords, client money and investments are safe, and that it removed the access right away and is contacting affected customers directly. It has not said how many people are affected; the news follows attacks on UK platforms Hargreaves Lansdown and AJ Bell earlier this month.",
+      "tip": "If you invest with Fidelity in the UK, expect convincing scam emails and calls that know your name and birth date, and never share a password or security code with anyone who contacts you.",
+      "source": "Portfolio Adviser",
+      "sourceShort": "PA",
+      "url": "https://portfolio-adviser.com/fidelity-becomes-latest-victim-of-cyberattack-spree/"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Nestlé (update)",
+      "type": "Business accounts",
+      "title": "Have I Been Pwned says the leaked Nestlé work-account directory holds more than 1 million email addresses.",
+      "summary": "Breach-alert service Have I Been Pwned obtained the copy of Nestlé's Microsoft work-account directory that an extortion group posted online and counted over 1 million email addresses, along with names, phone numbers, job titles, employers and locations for staff and guest users. Nestlé, which confirmed the break-in on December 10, says it is informing authorities and affected people and that its operations were not disrupted. Passwords were not reported as part of the leak.",
+      "tip": "Check your work and personal email at haveibeenpwned.com, and if you deal with Nestlé, be wary of emails or calls that use your job title or company name to ask for logins or payments.",
+      "source": "SecurityWeek",
+      "sourceShort": "SW",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
     {
       "date": "2026-12-21",
       "company": "Sompo Japan (via i-entry)",
