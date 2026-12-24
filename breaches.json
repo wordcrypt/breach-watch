@@ -1,7 +1,18 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "entries": [
+    {
+      "date": "2026-12-22",
+      "company": "JB Hi-Fi (Australia, via Bazaarvoice)",
+      "type": "Email list",
+      "title": "JB Hi-Fi warns Australian customers that names, emails and order details were taken from its product-review provider.",
+      "summary": "JB Hi-Fi emailed customers to say hackers got into Bazaarvoice, the outside company that runs its product reviews, between October 15 and 22. Names, email addresses, review nicknames, order numbers, order totals and rough location may have been taken; the retailer says passwords, logins, card details, home addresses and phone numbers were not included, and its own systems were not hit. Officeworks, Baby Bunting and other Australian retailers that use the same review service have also been named, and no customer count has been given.",
+      "tip": "If you shop at JB Hi-Fi or Officeworks, be wary of emails that mention a real order or ask you to leave a review, and sign in only by typing the store's address yourself.",
+      "source": "The Express Gazette",
+      "sourceShort": "EG",
+      "url": "https://www.express-gazette.com/technology-ai/jb-hi-fi-warns-australian-customers-their-data-may-have-been-accessed-in-bazaarvoice-breach-311583"
+    },
     {
       "date": "2026-12-22",
       "company": "Fidelity International (UK)",
@@ -23,6 +34,28 @@
       "source": "SecurityWeek",
       "sourceShort": "SW",
       "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "W3C",
+      "type": "Passwords",
+      "title": "Web standards body W3C resets every account password after a hacker copied its password hashes.",
+      "summary": "The World Wide Web Consortium says an attacker broke in through a flaw in its public HTML validator and spent about 32 hours inside its systems on December 19-20. The intruder copied the store of account passwords (scrambled, not plain text, but open to cracking), read several staff and board mailboxes, and took member records, support tickets and internal credentials. W3C has reset every account password, is replacing internal keys, has rebuilt the affected servers and says it has seen no misuse so far.",
+      "tip": "If you have a W3C account, set a new password through its official recovery page and change the same password anywhere else you used it.",
+      "source": "The Hacker News",
+      "sourceShort": "THN",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Fujifilm Business Innovation",
+      "type": "Business accounts",
+      "title": "Fujifilm says hackers reached the sign-in system for its office printer cloud services, exposing 15,761 access tokens.",
+      "summary": "Fujifilm Business Innovation says an outsider got into the sign-in system behind its cloud services for office printers and print shops, and services were suspended or limited from December 18. Its update says 15,761 access tokens, 684 app secrets, 354 sign-in link settings and 15 customer email addresses may have leaked, along with IDs and passwords used to connect its services to other apps. The company says it has seen no misuse and is restoring services.",
+      "tip": "If your business uses Fujifilm Apeos or Revoria cloud services, ask your Fujifilm contact which logins and connections to replace, and change any password you linked to those services.",
+      "source": "Fujifilm (company notice)",
+      "sourceShort": "FF",
+      "url": "https://www.fujifilm.com/uk/en/news/Regarding-Unauthorized-Access-to-FUJIFILM-Business-Innovation-Corp-Cloud-Services"
     },
     {
       "date": "2026-12-21",
