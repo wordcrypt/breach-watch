@@ -1,7 +1,51 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "entries": [
+    {
+      "date": "2026-12-25",
+      "company": "Fujicco (Japan)",
+      "type": "Passwords",
+      "title": "Japanese food maker Fujicco says about 2.43 million records from its online store were reached by hackers, including scrambled passwords.",
+      "summary": "Fujicco said an intruder got into its online shop and around 2,434,597 records were affected; that is a count of records, not people, and the final number is still being worked out. Passwords were stored in scrambled form, but the company warns short or simple ones could be worked out, and it found 150 records where masked card details were looked up. The shop has been shut, the case reported to Japan's privacy regulator and police, and customers will be contacted by email or post.",
+      "tip": "If you shop at Fujicco online, change that password anywhere else you used it and check your card statement for charges you don't recognize.",
+      "source": "SmartScope",
+      "sourceShort": "SS",
+      "url": "https://smartscope.blog/en/blog/fujicco-data-breach-about-2-43-million-records-2026/"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Sony PlayStation",
+      "type": "Passwords",
+      "title": "Sony tells PlayStation users to switch to passkeys after reports of accounts being taken over, even ones with two-step sign-in.",
+      "summary": "Sony sent account-safety advice by email and in the PlayStation App after a well-known YouTuber lost a 15-year-old account and more than 100 games were bought on it. Reports suggest the attacker talked their way through account recovery with support staff rather than cracking his sign-in, though Sony has not said how it happened or announced any breach. Sony is urging players to set up passkeys, keep profile details private and ignore unexpected messages and QR codes.",
+      "tip": "Turn on a passkey for your PlayStation account, change the password on the email linked to it, and keep purchase receipts and transaction numbers off social media.",
+      "source": "GBHackers",
+      "sourceShort": "GB",
+      "url": "https://gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Speedo (via Yotpo)",
+      "type": "Email list",
+      "title": "Speedo warns customers their names, emails and order details may have been taken in the Yotpo hack.",
+      "summary": "Swimwear brand Speedo told customers their data may have been exposed through Yotpo, the outside marketing and reviews company hacked earlier this month that serves more than 80 retailers. Names, email addresses and order details may be involved; Speedo says account passwords and payment details were not. No count of affected Speedo customers has been given.",
+      "tip": "If you've bought from Speedo online, be careful with emails or texts that mention a real order, and sign in only by typing the store's address yourself.",
+      "source": "IBTimes Singapore",
+      "sourceShort": "IBT",
+      "url": "https://www.ibtimes.sg/A000PTh"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Ivanti (cloud ITSM)",
+      "type": "Business accounts",
+      "title": "Ivanti tells customers of its cloud help-desk service to treat their stored connection passwords and keys as stolen.",
+      "summary": "Ivanti shut down its cloud IT service management platform after attackers reached a database holding the logins it uses to connect to customers' email, identity, code and storage systems. Microsoft says the stolen access was used to read directory data, search mailboxes and plant lasting access in some customers' Microsoft 365 accounts, and hundreds of customers have seen attempts. Ivanti says no unknown software flaw was used and is telling customers to replace every shared credential, starting with email and sign-in systems.",
+      "tip": "If your business uses Ivanti's cloud help desk, have your IT provider change every connected password and key now and check Microsoft 365 for apps or permissions nobody added.",
+      "source": "CSO Online",
+      "sourceShort": "CSO",
+      "url": "https://csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
+    },
     {
       "date": "2026-12-22",
       "company": "JB Hi-Fi (Australia, via Bazaarvoice)",
@@ -34,6 +78,28 @@
       "source": "SecurityWeek",
       "sourceShort": "SW",
       "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "Eurostar (via supplier app)",
+      "type": "Email list",
+      "title": "Eurostar says hackers took passenger names, emails and December trip details through a supplier's app.",
+      "summary": "Eurostar said it spotted unauthorized activity on December 17 in an app from an outside provider used by its staff, and has told affected passengers. Names, email addresses and booking details such as travel dates, routes, booking references and seats were taken, and some records also held phone numbers and birth dates. Eurostar says payment, passport and password information was not involved, and it has not said how many people were affected.",
+      "tip": "If you booked Eurostar travel this month, distrust calls, texts or emails about your trip that ask for payment or details, and check bookings only in the official app or website.",
+      "source": "The Record",
+      "sourceShort": "REC",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+    },
+    {
+      "date": "2026-12-21",
+      "company": "LastPass (phishing campaign)",
+      "type": "Password managers",
+      "title": "LastPass warns of fake security alerts built to steal users' master passwords and one-time codes as they type them.",
+      "summary": "LastPass says a phishing campaign began December 16 with emails dressed up as LastPass security alerts, sent from real but hijacked email accounts so they slip past filters. The links lead to a look-alike LastPass sign-in page that passes the master password and codes to the real service on the spot, letting attackers get in. LastPass reports no break-in of its own systems and has not confirmed whether any accounts were taken over.",
+      "tip": "Never click a link in a 'security alert' email; open the app or type the site's address yourself, and if you entered your details on a strange page, change your master password from another device.",
+      "source": "BleepingComputer",
+      "sourceShort": "BC",
+      "url": "https://bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords"
     },
     {
       "date": "2026-12-21",
