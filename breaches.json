@@ -1,7 +1,40 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "entries": [
+    {
+      "date": "2026-12-24",
+      "company": "Heart Internet (UK)",
+      "type": "Passwords",
+      "title": "UK web host Heart Internet resets every customer password and two-step login after an intruder reached its customer systems.",
+      "summary": "Heart Internet, a UK domain and hosting company, found on December 23 that an outsider had got into internal systems holding customer details, and emailed customers on Christmas Eve. Names, email and postal addresses, business and VAT details, account IDs and login IP addresses were involved, and scrambled account passwords and two-step login data may have been too; some shared-hosting customers' website files and databases may also have been reached. The company has reset all passwords and two-step settings, closed the routes it found, and reported the breach to the UK privacy regulator.",
+      "tip": "If you use Heart Internet, set a new unique password only through its real website, change it anywhere else you used the old one, and never give out a login code to anyone who contacts you.",
+      "source": "Euronewsweek",
+      "sourceShort": "EN",
+      "url": "https://euronewsweek.co.uk/tech/heart-internet-customers-face-christmas-password-reset-after-data-breach/"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "HelloFresh",
+      "type": "Email list",
+      "title": "Meal-kit company HelloFresh says attackers reached customer names, emails, phone numbers and addresses across its brands.",
+      "summary": "HelloFresh said it learned on December 21 that outsiders had used AI-driven methods to get at some customer information across all of its brands. Names, email addresses, phone numbers, delivery and billing addresses and order details may have been accessed; the company says full payment details and passwords were not. It has secured its systems, is investigating with outside experts and is contacting affected customers directly.",
+      "tip": "If you have ordered from HelloFresh or its sister brands, be wary of emails, texts or calls about your orders or refunds, and log in only through the official app or website.",
+      "source": "Global News",
+      "sourceShort": "GN",
+      "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "Iberia (lost-luggage records)",
+      "type": "Email list",
+      "title": "Iberia emails passengers who reported lost bags that their contact and booking details were taken.",
+      "summary": "Spanish airline Iberia told some customers that an intruder got into its systems on December 19 and took details linked to lost-luggage reports. Names, email addresses, phone numbers, booking codes, ticket numbers, routes, bag delivery addresses and bag tag numbers were exposed; the company has not said how many people are affected, and no passwords or bank details were reported taken. Iberia is warning customers to watch for phishing and spam that uses these details.",
+      "tip": "If you reported a lost bag to Iberia, treat any call or message about your luggage, deliveries or compensation with suspicion, even if it knows your trip, and never share codes, passwords or card details.",
+      "source": "ADSLZone",
+      "sourceShort": "AZ",
+      "url": "https://www.adslzone.net/noticias/seguridad/iberia-robo-datos-clientes-equipaje-extraviado/"
+    },
     {
       "date": "2026-12-25",
       "company": "Fujicco (Japan)",
