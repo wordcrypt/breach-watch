@@ -1,7 +1,40 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "company": "Rogers (Canada)",
+      "type": "Email list",
+      "title": "Rogers warns some internet and TV customers that their names, contact details and account numbers may have been seen by an intruder.",
+      "summary": "Rogers began emailing some internet and television customers in Ontario, New Brunswick and Newfoundland and Labrador on Boxing Day after finding an outsider in an internal system its customer-service staff use. Names, home and email addresses, phone numbers and account numbers may have been viewed; Rogers says passwords, card numbers, financial details and birth dates were not. The company has secured the system, called in police and has not said how many customers are affected.",
+      "tip": "If you have Rogers internet or TV, be suspicious of any call, text or email that quotes your account number, and never give a password or payment details to someone who contacts you first.",
+      "source": "Around Prague",
+      "sourceShort": "AP",
+      "url": "https://aroundprague.cz/en/news/technology/rogers-cyber-attack-what-customer-data-may-have-been-exposed-and-what-to-know"
+    },
+    {
+      "date": "2026-12-25",
+      "company": "ZeroTier",
+      "type": "Business accounts",
+      "title": "Networking service ZeroTier tells customers to rebuild their networks and reset two-step login after an intruder spent days in its systems.",
+      "summary": "ZeroTier emailed customers on Christmas Day that an outsider was inside its internal network and databases from about December 18 to 22. Admin names and emails, network and device details, scrambled passwords and some billing data may have been reached, and the company cannot rule out that the keys controlling customers' hosted networks were taken, which could let someone add devices to them. ZeroTier has replaced its own credentials and keys, patched the holes and is urging customers to set up new networks and re-enroll in two-step login.",
+      "tip": "If your business or home lab uses ZeroTier, follow its official steps to recreate your networks, set up two-step login again, look for devices you don't recognize, and change that password anywhere else you used it.",
+      "source": "CyberDelegate",
+      "sourceShort": "CD",
+      "url": "https://www.cyberdelegate.com/zerotier-discloses-security-breach-affecting-internal-systems/"
+    },
+    {
+      "date": "2026-12-24",
+      "company": "Costco (Taiwan)",
+      "type": "Reused passwords",
+      "title": "Costco Taiwan says intruders used taken-over member accounts to reach 870 members' records, some with national ID numbers.",
+      "summary": "Costco Wholesale Taiwan said outsiders logged in with compromised member accounts and got at 870 records; 511 held names, emails, phone numbers, home addresses and national ID numbers, and 359 held only membership card numbers. The company says passwords and full card details were not exposed, and it has not said how the accounts were taken over. It has blocked the suspicious accounts, fixed the weak spots, added round-the-clock monitoring and told affected members and regulators.",
+      "tip": "If you shop at Costco Taiwan, give your online account its own unique password, turn on two-step login, and ignore messages asking for your password or payment details.",
+      "source": "Focus Taiwan",
+      "sourceShort": "FT",
+      "url": "https://focustaiwan.tw/business/202612240017"
+    },
     {
       "date": "2026-12-24",
       "company": "Heart Internet (UK)",
