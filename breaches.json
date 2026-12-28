@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "entries": [
+    {
+      "date": "2026-12-27",
+      "company": "Vodafone (UK)",
+      "type": "Email list",
+      "title": "Vodafone UK emails fewer than 25,000 customers that contact details, bank account numbers and sort codes were reached in a pre-Christmas break-in.",
+      "summary": "Vodafone spotted an outsider in parts of its systems on December 22, shut those systems down and began emailing affected UK customers on December 27. Depending on the customer, emails, contact details, Vodafone account information, recent phone purchases, bank account numbers and sort codes, and in some cases partial card details may have been seen; Vodafone says passwords, PINs and online banking logins were not reached. It has told the UK data regulator and police and says it has seen no further suspicious activity.",
+      "tip": "If you are a Vodafone UK customer, check your bank statements for unfamiliar direct debits, change your Vodafone account password, and never give a PIN or one-time code to anyone who contacts you out of the blue.",
+      "source": "Hackread",
+      "sourceShort": "HR",
+      "url": "https://hackread.com/vodafone-data-breach-25000-uk-customers"
+    },
+    {
+      "date": "2026-12-27",
+      "company": "Linktree (via Intercom)",
+      "type": "Email list",
+      "title": "Linktree warns users that names, emails and phone numbers were read from its customer-support system using one of its own access keys.",
+      "summary": "Linktree emailed users on December 27 after learning a day earlier that someone had used one of its integration keys to get into its Intercom support account back in July. Names, email addresses, phone numbers and, for some accounts, location, device details and subscription status could be read. Linktree's notice says passwords were not accessed, and it has not said how many users are affected.",
+      "tip": "If you use Linktree, treat any email or text about your account with suspicion and sign in by typing linktr.ee yourself rather than clicking a link in a message.",
+      "source": "Cybersixt",
+      "sourceShort": "CS",
+      "url": "https://cybersixt.com/originals/linktree-data-breach"
+    },
     {
       "date": "2026-12-26",
       "company": "Rogers (Canada)",
