@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "company": "Citrix (Endpoint Management cloud)",
+      "type": "Business accounts",
+      "title": "Citrix tells customers of its cloud device-management service to change every password, key and token stored there after an attacker copied customer data.",
+      "summary": "Citrix said an attacker used a flaw in an old software component to take over a server in its Endpoint Management cloud service and then reached customer databases, backups and stored credentials. Depending on the customer, staff names, emails, phone numbers, device details and location history, plus the passwords, tokens, certificates and keys set up in the service, may have been taken. Citrix has rebuilt the service and patched the flaw, and is urging all cloud customers, even ones it has not contacted, to reset those credentials, including Wi-Fi and VPN passwords pushed to devices.",
+      "tip": "If your company manages phones or laptops with Citrix Endpoint Management, ask your IT provider to confirm every password and key in it has been changed, and be extra wary of phishing emails this week.",
+      "source": "The Hacker News",
+      "sourceShort": "THN",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+      "date": "2026-12-28",
+      "company": "GoOut (Czech Republic)",
+      "type": "Passwords",
+      "title": "Czech ticket seller GoOut warns customers that names, emails and scrambled passwords were reached in a December 20 attack.",
+      "summary": "GoOut emailed customers after attackers exploited a weakness in its website code on a cloud system on December 20. First and last names, email addresses and hashed passwords may have been reached, and GoOut admits weak passwords could be guessed; payment details were not leaked. The company took the vulnerable part offline, added extra protection and cancelled possibly stolen logins, and asks users to change their passwords and watch for fake GoOut emails.",
+      "tip": "If you have a GoOut account, change its password now, change it anywhere else you used the same one, and turn on two-step sign-in where offered.",
+      "source": "Lupa.cz",
+      "sourceShort": "LU",
+      "url": "https://www.lupa.cz/aktuality/kyberutok-oznamil-take-goout-utocnici-muzou-odhadnout-hesla/"
+    },
     {
       "date": "2026-12-27",
       "company": "Vodafone (UK)",
@@ -102,6 +124,17 @@
       "url": "https://smartscope.blog/en/blog/fujicco-data-breach-about-2-43-million-records-2026/"
     },
     {
+      "date": "2026-12-24",
+      "company": "Vagaro",
+      "type": "Passwords",
+      "title": "Salon and fitness booking platform Vagaro says an intruder took encrypted login passwords and the key to unlock them, in a breach listed at about 16.9 million.",
+      "summary": "Vagaro, which runs booking and payments for beauty, wellness and fitness businesses, found suspicious activity on its network in October and finished its investigation in early December. Names, dates of birth, usernames, email addresses and login passwords were taken, along with the file holding the key to decrypt those passwords; a Delaware state filing lists about 16.9 million people affected. Vagaro says it has no sign the passwords were unlocked or used, is now requiring two-step sign-in on new logins, and is notifying users by email and text through December 30.",
+      "tip": "If you book appointments or work at a business that uses Vagaro, change your Vagaro password and any other password that is the same or similar.",
+      "source": "ComplexDiscovery",
+      "sourceShort": "CD",
+      "url": "https://complexdiscovery.com/vagaro-told-washington-the-attacker-took-the-key-to-its-stored-passwords/"
+    },
+    {
       "date": "2026-12-22",
       "company": "Sony PlayStation",
       "type": "Passwords",
@@ -166,6 +199,17 @@
       "source": "SecurityWeek",
       "sourceShort": "SW",
       "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Muziker",
+      "type": "Passwords",
+      "title": "Music gear retailer Muziker logs out all customers after a break-in that reached account data, encrypted passwords and order details.",
+      "summary": "Muziker said an attack on December 17 reached customer names, emails, phone numbers, addresses and order history, and may also have reached account data and encrypted passwords. Bank account numbers given for refunds and pickup PIN codes sent by text may also have been seen, though payment card numbers were not. Muziker signed everyone out, cancelled password-reset links, changed the pickup PINs and told banks, payment firms and EU data regulators.",
+      "tip": "If you shop at Muziker, change your password there and anywhere you reused it, and check any refund or delivery message directly with Muziker instead of clicking its links.",
+      "source": "TOUCHIT",
+      "sourceShort": "TI",
+      "url": "https://touchit.sk/muziker-unik-udajov-december-2026/957883/"
     },
     {
       "date": "2026-12-21",
