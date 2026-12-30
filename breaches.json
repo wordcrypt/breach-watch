@@ -1,7 +1,40 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "company": "Monoprix (France)",
+      "type": "Email list",
+      "title": "French retailer Monoprix tells shoppers that names, contact details, birth dates and loyalty-account data may have been exposed.",
+      "summary": "Monoprix began notifying customers on December 29 about a security incident that may have exposed their names, postal and email addresses, phone numbers, dates of birth and loyalty-account details. The company says passwords and bank details were not affected and has not said how many people are involved. It says it has secured the affected systems and reported the incident to France's data protection regulator.",
+      "tip": "If you shop at Monoprix, expect convincing fake 'customer service' emails or calls that use your real details, and never hand over a password or card number to someone who contacts you first.",
+      "source": "IT Social",
+      "sourceShort": "ITS",
+      "url": "https://itsocial.fr/contenus/actualites/cyberattaque-monoprix-donnees-fidelite/"
+    },
+    {
+      "date": "2026-12-29",
+      "company": "Endowus (Singapore, via Nightfall)",
+      "type": "Email list",
+      "title": "Wealth manager Endowus emails clients after an intruder used a security vendor's access to download files holding client information.",
+      "summary": "Endowus said its data security vendor Nightfall warned it on December 24 that an outsider had used Nightfall's access to download files, and on December 28 it confirmed some of those files held clients' personal information. The company has not said how many clients or which details are involved, but says it sees no sign anyone got into its app, website, accounts, passwords or money. It has cut off the vendor's access, told Singapore's regulators and contacted affected clients.",
+      "tip": "If you invest with Endowus, treat any unexpected message about your account with suspicion and log in only through the app or a website address you type yourself.",
+      "source": "Reuters",
+      "sourceShort": "RT",
+      "url": "https://kfgo.com/2026/12/29/endowus-says-vendor-breach-exposed-client-data-no-sign-of-account-access/"
+    },
+    {
+      "date": "2026-12-28",
+      "company": "Spark (New Zealand)",
+      "type": "Email list",
+      "title": "Spark says about 85,000 customers' names, emails, phone numbers and account numbers were reached in a Boxing Day attack.",
+      "summary": "New Zealand telecom Spark spotted suspicious activity on Boxing Day and briefly took its Spark and Skinny websites offline. It says names, email addresses, phone numbers and account numbers of about 85,000 customers were accessed, plus home addresses for about 2,000; passwords, card and bank details and ID documents were not. Spark has told the Privacy Commissioner and is contacting affected customers.",
+      "tip": "If you are a Spark or Skinny customer, be wary of texts, calls or emails that quote your account number, and check anything urgent by calling Spark on its published number.",
+      "source": "1News",
+      "sourceShort": "1N",
+      "url": "https://1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack"
+    },
     {
       "date": "2026-12-28",
       "company": "Citrix (Endpoint Management cloud)",
