@@ -1,7 +1,18 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
+    {
+      "date": "2026-12-30",
+      "company": "Zoho",
+      "type": "Business accounts",
+      "title": "Zoho says scammers tricked two employees and used their accounts to copy customer contact, billing and contract records.",
+      "summary": "Business software maker Zoho said attackers fooled two staff members with a social engineering scheme, then used one of the hijacked employee accounts to pull customer details from an internal records system. Names, job titles, emails, phone numbers, company addresses, subscription and invoice details, and past sales and support conversations may have been copied; Zoho says customer logins, data inside Zoho apps, and card or bank numbers were not taken. Zoho has cut off the access, secured both accounts, and is contacting affected customers and authorities while it keeps investigating.",
+      "tip": "If your business uses Zoho, treat any call or email about a Zoho invoice, renewal or new bank details as suspect, and never give out passwords or one-time codes to someone who contacts you.",
+      "source": "SecurityWeek",
+      "sourceShort": "SW",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+    },
     {
       "date": "2026-12-29",
       "company": "Monoprix (France)",
