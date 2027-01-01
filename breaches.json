@@ -1,7 +1,29 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
+    {
+      "date": "2026-12-31",
+      "company": "Zapier",
+      "type": "Business accounts",
+      "title": "Zapier says an intruder used a staff account for four months to read customer records, scrambled passwords and logins typed into automations.",
+      "summary": "Automation service Zapier said someone used an employee's account to query an internal analytics tool between March 30 and July 27, 2026, pulling customer records and the settings of users' automated workflows (Zaps). Names, emails, hashed passwords and some support tickets were reached, and any API keys, tokens or passwords pasted straight into Zap steps should be treated as exposed; Zapier says logins saved through its normal app connections were not affected. The company cut off the access, tightened sign-in rules for internal tools, and released a cleanup tool to help customers find and replace exposed credentials.",
+      "tip": "If you use Zapier, change your Zapier password, turn on two-step login, and replace any password or key you ever typed directly into a Zap step.",
+      "source": "The Hacker News",
+      "sourceShort": "THN",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    },
+    {
+      "date": "2026-12-30",
+      "company": "Vail Resorts",
+      "type": "Email list",
+      "title": "Leaked Vail Resorts data holds 8.9 million email addresses plus names, birth dates and Epic Pass purchase details.",
+      "summary": "Have I Been Pwned loaded data from a Vail Resorts break-in claimed by an extortion gang, finding 8.9 million unique email addresses along with names, contact details, birth dates, survey answers, Epic Pass purchases and partial card details. Employee job titles and pay rates were also in the leak; no account passwords were reported. Vail told staff it contained the intrusion and alerted federal law enforcement, but had not posted a public notice.",
+      "tip": "If you've bought an Epic Pass or stayed at a Vail resort, watch for emails about your pass, refunds or account problems and sign in only by typing the official website yourself.",
+      "source": "BleepingComputer",
+      "sourceShort": "BC",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    },
     {
       "date": "2026-12-30",
       "company": "Zoho",
