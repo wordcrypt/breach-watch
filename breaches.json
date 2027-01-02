@@ -1,7 +1,40 @@
 {
   "_readme": "Breach Watch list for wordcrypt.com/breaches/ (newest first). Updated by WordCrypt's daily breach watch. Each entry: date (YYYY-MM-DD), dateLabel (optional), company, type (Passwords | Reused passwords | Email list | Business accounts | Password managers), title, summary, tip, source, sourceShort, url.",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "entries": [
+    {
+      "date": "2027-01-01",
+      "company": "Lithuania e-government gateway (VIISP)",
+      "type": "Email list",
+      "title": "Lithuania says attackers took names, birth dates and personal ID codes tied to 2.9 million accounts on its national e-services gateway.",
+      "summary": "Lithuania's State Digital Solutions Agency said intruders got into the Geological Survey's network and used its normal data link to reach the e-government gateway, where they spent about half an hour before being blocked on December 31. Names, birth dates and personal ID codes were taken, along with company names and codes, and email addresses, phone numbers and bank account numbers may have been reached where people had added them; officials say this alone is not enough to sign in to banking or government accounts. The agency is patching software, tightening firewalls and watching the system around the clock, and has told police and the data protection regulator.",
+      "tip": "If you use Lithuania's e-services, treat any call, text or email that knows your personal code as suspect, and never approve a login or payment you did not start yourself.",
+      "source": "Cybernews",
+      "sourceShort": "CN",
+      "url": "https://cybernews.com/security/lithuania-e-government-hack-security-meeting/"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "Foxit",
+      "type": "Business accounts",
+      "title": "PDF maker Foxit says attackers reached sign-in settings for about 11,000 organisations, with secret login keys possibly leaked for up to 5,000.",
+      "summary": "Foxit said attackers used a flaw in its Admin Console to read customers' integration settings and credentials, including keys that link Foxit to company sign-in systems such as Microsoft, Google and Okta, and later said its eSign service, customer accounts and some internal systems were also reached. Around 920 eSign accounts were accessed, and customer email addresses and some sign-in tokens, which can keep working after a password change, were exposed. Foxit released an emergency fix, is cancelling affected tokens, and is telling businesses to delete and replace any keys they created for Foxit; it says the attack is not yet fully contained.",
+      "tip": "If your business uses Foxit eSign or Admin Console, change those passwords, turn on two-step login, and have whoever runs your IT delete and replace every key set up for Foxit.",
+      "source": "The Next Web",
+      "sourceShort": "TNW",
+      "url": "https://thenextweb.com/news/foxit-breach-esign-11000-organisations-login-keys"
+    },
+    {
+      "date": "2026-12-31",
+      "company": "Sodra (Lithuania)",
+      "type": "Passwords",
+      "title": "Lithuania's social insurance fund Sodra says intruders logged into about 5,550 residents' online accounts and pulled 1,450 detailed data summaries.",
+      "summary": "Sodra said unauthorised logins to its online resident portal came from an Estonian IP address on December 29 and 30, using people's personal ID codes to open the main account pages, which show work history and pension savings. About 1,450 detailed summaries were also taken, which may include names, insurance contributions and insured income. Sodra blocked the access, has told the national cyber security centre, the data protection regulator and police, and will contact affected people individually.",
+      "tip": "If you have a Sodra account, watch for its notice and be wary of anyone who contacts you quoting your work or pension details.",
+      "source": "LRT",
+      "sourceShort": "LRT",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3161265/cyberattack-on-lithuania-s-sodra-exposes-data-from-several-thousand-personal-accounts"
+    },
     {
       "date": "2026-12-31",
       "company": "Zapier",
